@@ -5,8 +5,8 @@
     <AssemblyName>AutoEnvPlus.Core</AssemblyName>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="BouncyCastle.Cryptography" Version="2.6.2" />
-    <PackageReference Include="Sigstore.Net" Version="1.0.3" />
+    <PackageReference Include="BouncyCastle.Cryptography" Version="2.7.0" />
+    <PackageReference Include="Sigstore.Net" Version="1.1.0" />
   </ItemGroup>
   <ItemGroup>
     <InternalsVisibleTo Include="AutoEnvPlus.Core.Tests" />
